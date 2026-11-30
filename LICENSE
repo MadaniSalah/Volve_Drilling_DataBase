@@ -1,0 +1,53 @@
+Volve Drilling Database
+Copyright (c) 2026 Salah Madani
+
+This repository and the Volve Drilling Database are distributed under two sets of terms.
+
+1. Volve data
+
+The data contained in the Volve Drilling Database is Licensed Material of the Volve Data Village,
+owned by Equinor ASA and the former Volve license partners, ExxonMobil Exploration and Production
+Norway AS and Bayerngas Norge AS. The data is made available under the Equinor Terms and Conditions
+for Use of License to Data for the Volve Data Village, included in this repository as
+Volve_Terms_and_Conditions.pdf. Every use of the data, in this database or in any work derived from
+it, remains subject to those terms, in particular:
+
+  a) the data may not be sold;
+  b) Equinor and the former Volve license partners must be credited, with a reference to the
+     Terms and Conditions;
+  c) the data may not be used in a misleading manner or presented in a distorted or incorrect manner;
+  d) the names and trademarks of Equinor and the former Volve license partners may not be used to
+     support, recommend or market any use, product or service;
+  e) the data is provided as is, without warranty.
+
+The Volve Drilling Database is Adapted Material within the meaning of clause 3.5 of those terms.
+Nothing in this license restricts any recipient from complying with them.
+
+2. Database structure and documentation
+
+The organisation of the data into the Volve Drilling Database, including its schemas, tables, column
+structure and descriptions, and the data catalogue, is the work of Salah Madani and is licensed under
+the Creative Commons Attribution NonCommercial 4.0 International License (CC BY-NC 4.0).
+Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You may copy, share and adapt this work for research, teaching and learning, provided that:
+
+  a) you credit Salah Madani as the author of the Volve Drilling Database, together with the
+     credit to Equinor and the former Volve license partners required in section 1;
+  b) you do not use it for commercial purposes;
+  c) you state any changes you made.
+
+3. Purpose and endorsement
+
+The Volve Drilling Database was built for research and learning. It is not endorsed by, sponsored by
+or connected with Equinor or the former Volve license partners.
+
+4. No warranty
+
+The database and its documentation are provided as is, without warranty of any kind. The author
+accepts no liability arising from any use of the database.
+
+5. Citation
+
+Salah Madani (2026). Volve Drilling Database. https://doi.org/10.5281/zenodo.24666486. Data: Equinor and the former Volve license
+partners, Volve Data Village, used under the Volve Terms and Conditions.
