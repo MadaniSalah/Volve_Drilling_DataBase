@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it as below and credit Equinor and the former Volve license partners as the source of the data."
+type: dataset
+title: "Volve Drilling Database"
+version: "1.0"
+date-released: 2026-11-30
+doi: 10.5281/zenodo.24666486
+url: "https://doi.org/10.5281/zenodo.24666486"
+repository: "https://github.com/MadaniSalah/Volve_Drilling_DataBase"
+license: CC-BY-NC-4.0
+authors:
+  - family-names: Madani
+    given-names: Salah
+abstract: "Drilling data of the Volve field (Norwegian North Sea, Equinor) organised as a single relational database: Landmark EDM, COMPASS, daily drilling reports and WITSML real time data, each kept in its source structure."
+keywords:
+  - Volve field
+  - drilling engineering
+  - drilling operations
+  - real time drilling data
+  - WITSML
+  - daily drilling reports
+  - well planning
+  - directional surveys
+  - BHA
+  - torque and drag
+  - Norwegian Continental Shelf
+references:
+  - type: data
+    title: "Volve field data set"
+    authors:
+      - name: Equinor
+    year: 2018
+    url: "https://www.equinor.com/energy/volve-data-sharing"
